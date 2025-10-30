@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+pdfplumber
+ollama
+pytest
+httpx
+multipart
+pytest-asyncio
+reportlab
